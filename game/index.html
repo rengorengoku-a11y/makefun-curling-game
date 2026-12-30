@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polished Ice — sweeping redraws the curl for every later stone</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #0a1f3a;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Verdana, Geneva, sans-serif;
+  }
+  #rink {
+    width: min(100vw, calc(100vh * 1.6));
+    height: auto;
+    display: block;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+    cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<canvas id="rink" width="1152" height="720"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
